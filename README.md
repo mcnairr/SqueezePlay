@@ -47,4 +47,4 @@ Only controlled labels, pack quantities and error categories enter the custom pa
 
 The existing [Pages workflow](.github/workflows/pages.yml) builds on a push to `main` and publishes `dist/`. The Pages custom domain is [www.squeezeplayvinyl.com](https://www.squeezeplayvinyl.com/). Relative links also work when the site is served from a project subdirectory.
 
-The homepage concept render illustrates the planned yellow adapter. The guide and video show the supplied black prototype and original jacket concept. Their optimized versions are in [public/images](public/images/).
+The homepage and link previews pair a still from the supplied prototype video with a crop of the original jacket design board. The guide uses the supplied top and underside prototype photographs and jacket artwork. The published assets are in [public/images](public/images/).

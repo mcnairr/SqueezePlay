@@ -59,7 +59,8 @@ function head(page) {
     <title>${titles[page]}</title><meta name="description" content="${descriptions[page]}"><meta name="theme-color" content="#f8f5ec">
     <link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:site_name" content="Squeeze Play">
     <meta property="og:title" content="${titles[page]}"><meta property="og:description" content="${descriptions[page]}"><meta property="og:url" content="${url}">
-    <meta property="og:image" content="https://www.squeezeplayvinyl.com/images/adapter-1440.webp"><meta name="twitter:card" content="summary_large_image">
+    <meta property="og:image" content="https://www.squeezeplayvinyl.com/images/prototype-and-jacket.jpg"><meta property="og:image:width" content="960"><meta property="og:image:height" content="504">
+    <meta property="og:image:alt" content="The Squeeze Play prototype beside the original yellow adapter and record-jacket concept."><meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="./record.svg" type="image/svg+xml"><link rel="stylesheet" href="./src/style.css">
     <script type="module" src="./src/main.js"></script>`;
 }
