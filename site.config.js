@@ -1,4 +1,4 @@
-// Edit the confirmed order count and commit to update all progress displays.
+// Count reserved adapters: add one per single and two per pair.
 export const campaign = {
   confirmedOrders: 9,
   productionGoal: 100,

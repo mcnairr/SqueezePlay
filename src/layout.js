@@ -49,8 +49,7 @@ function tracker({confirmedOrders, productionGoal}) {
     <div class="tracker-inner"><div class="tracker-title"><span class="micro">${icon('bars')} First production run</span><h2 id="run-title">Road to ${productionGoal}.</h2></div>
     <div class="meter"><div class="meter-heading"><span><b>${confirmedOrders}</b><span class="muted"> / ${productionGoal} pre-orders</span></span><span class="micro percent">${percentage}%</span></div>
     <progress value="${Math.min(confirmedOrders, productionGoal)}" max="${productionGoal}" aria-label="Pre-orders toward production">${percentage}%</progress>
-    <p>${reached ? 'The first run has reached its production goal.' : 'Manufacturing begins when we reach ' + productionGoal + ' pre-orders.'}</p></div>
-    <div class="next-order"><span class="micro">${reached ? 'First run' : 'Next up'}</span><strong>${reached ? 'Goal met' : '#' + String(confirmedOrders + 1).padStart(3, '0')}</strong></div></div></section>`;
+    <p>${reached ? 'The first run has reached its production goal.' : 'Manufacturing begins when ' + productionGoal + ' adapters are reserved.'}</p></div></div></section>`;
 }
 
 function head(page) {

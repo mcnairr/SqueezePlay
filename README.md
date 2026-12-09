@@ -22,7 +22,7 @@ npm.cmd run preview
 
 The waitlist posts names, email addresses and pack choices to the owner's Formspree form, `mzegdvpo`. JavaScript adds a two-step flow, validation, recoverable errors and an inline confirmation. The standard form also accepts submissions with JavaScript disabled. Review accepted submissions in the Formspree dashboard.
 
-After reconciling repeat or withdrawn reservations, edit `campaign.confirmedOrders` in [site.config.js](site.config.js) and commit the change. Each reservation counts as one order, including a pair. The tracker derives the percentage and next order number from this value. Price and goal changes also belong in this file.
+After reconciling repeat or withdrawn reservations, count one adapter per single and two per pair. Enter the total in `campaign.confirmedOrders` in [site.config.js](site.config.js) and commit the change to update the progress bar. Price and goal changes also belong in this file.
 
 ## Measure demand
 
