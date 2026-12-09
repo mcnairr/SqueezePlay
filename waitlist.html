@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><!--head--></head>
+<body data-page="waitlist"><!--header-->
+<main id="main" class="wrap detail-page">
+  <div class="split-page signup-layout">
+    <header class="page-intro"><p class="eyebrow"><span class="speed-lines"></span> First-run waitlist</p><h1>Get in<br><em>the groove.</em></h1>
+      <p class="lead">Reserve your Squeeze Play for the first production run. We’ll email you when we reach {{goal}} pre-orders.</p>
+      <p class="signup-note">{{icon:ticket}} Free to join. No payment details.</p></header>
+    <section class="form-panel" aria-label="Pre-order reservation">
+      <form id="waitlist-form" method="post" action="https://formspree.io/f/mzegdvpo">
+        <div data-step="pack"><span class="micro step-label">Your reservation</span><h2>Choose your setup.</h2>
+          <fieldset class="packs"><legend class="sr-only">Choose a pack</legend>
+            <label class="pack"><input type="radio" name="pack" value="single" checked><span><b>The single</b><small>1 adapter</small></span><strong>${{single}}</strong></label>
+            <label class="pack"><input type="radio" name="pack" value="pair"><span><b>The pair</b><small>2 adapters</small></span><strong>${{pair}}</strong></label>
+          </fieldset>
+          <button type="button" class="button primary full js-only" id="choose-pack">Continue</button>
+        </div>
+        <div data-step="contact"><span class="micro step-label">Your contact details</span><h2 tabindex="-1">Save your spot.</h2>
+          <p class="selection js-only"><span id="selection-label"></span><button type="button" class="text-action" id="change-pack">Change</button></p>
+          <fieldset id="contact-fields">
+            <label for="signup-name">Name</label><input id="signup-name" type="text" name="name" autocomplete="name" maxlength="100" required>
+            <label for="signup-email">Email address</label><input id="signup-email" type="email" name="email" autocomplete="email" maxlength="254" required>
+            <div class="honey" aria-hidden="true"><label>Leave empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+            <p class="field-note">We’ll contact you about this production run. <a href="./privacy.html">Privacy details</a></p>
+            <button type="submit" class="button primary full" id="submit-order">{{icon:ticket}} Join the waitlist</button>
+          </fieldset>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+      <div class="confirmation" id="success" hidden><span class="success-icon">{{icon:check}}</span><p class="eyebrow">Reservation received</p>
+        <h2 tabindex="-1">You’re on the list.</h2><p>We’ve received your <strong id="confirmed-pack"></strong> reservation. Watch your inbox for production and delivery updates when the first run reaches {{goal}} orders.</p>
+        <a href="./index.html" class="button secondary">Back to the adapter</a></div>
+    </section>
+  </div>
+  <!--tracker-->
+</main><!--footer--></body></html>

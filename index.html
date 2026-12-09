@@ -1,15 +1,38 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SqueezePlay</title>
-    <link rel="stylesheet" href="./src/style.css" />
-    <script type="module" src="./src/main.js"></script>
-  </head>
-  <body>
-    <main>
-      <h1>SqueezePlay</h1>
-    </main>
-  </body>
-</html>
+<html lang="en"><head><!--head--></head>
+<body data-page="adapter"><!--header-->
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="speed-lines" aria-hidden="true"></span> One-handed 45 RPM adapter</p>
+      <h1>Less fuss.<br><em>More music.</em></h1>
+      <p class="lead">Meet Squeeze Play. A one-handed adapter for your 45s that releases cleanly, so your vinyl stays on the deck.</p>
+      <div class="actions"><a class="button primary" href="./waitlist.html" data-cta="hero">{{icon:ticket}} Join the waitlist</a>
+        <a class="button secondary" href="./how-it-works.html">{{icon:play}} How it works</a></div>
+      <p class="hero-note"><b>${{single}} single</b><span class="dot-divider">/</span><b>${{pair}} pair</b><span class="note-rule"></span>No payment today</p>
+    </div>
+    <figure class="hero-art">
+      <div class="picture-frame"><img class="hero-photo" src="./images/adapter-1440.webp" srcset="./images/adapter-720.webp 720w, ./images/adapter-1440.webp 1440w" sizes="(max-width: 760px) 92vw, 52vw" width="1440" height="960" alt="Yellow Squeeze Play concept with an engraved play mark at the center of a vinyl single." fetchpriority="high">
+        <div class="rpm-seal" aria-hidden="true"><span>45</span><small>RPM</small></div>
+        <button type="button" class="watch js-only" data-open-demo>{{icon:play}} Watch it spin</button>
+        <noscript><a class="watch" href="./images/prototype-spin.mp4">Watch it spin</a></noscript>
+      </div>
+      <figcaption><span><i class="round-dot"></i> Side A <i class="slash">/</i> Adapter concept</span><span class="groove-mark" aria-hidden="true"></span></figcaption>
+    </figure>
+  </section>
+  <div class="wrap"><!--tracker--></div>
+  <section class="wrap offers section" data-section="pricing" aria-labelledby="offer-title">
+    <header class="section-head"><div><p class="eyebrow"><span class="speed-lines"></span> First-run pricing</p><h2 id="offer-title">Pick your setup.</h2></div>
+      <p>One turntable at home or two decks in the booth.<br class="wide-only"> Choose your spot in the first run.</p></header>
+    <div class="offer-grid">
+      <a class="offer" href="./waitlist.html?pack=single" data-cta="pricing_single"><span class="mini-records" aria-hidden="true"><i></i></span>
+        <span class="offer-name">The single<small>One Squeeze Play adapter</small></span><strong>${{single}}</strong><span class="offer-action">Reserve single</span></a>
+      <a class="offer" href="./waitlist.html?pack=pair" data-cta="pricing_pair"><span class="mini-records double" aria-hidden="true"><i></i><i></i></span>
+        <span class="offer-name">The pair<small>Two Squeeze Play adapters</small></span><strong>${{pair}}</strong><span class="offer-action">Reserve pair</span></a>
+    </div>
+  </section>
+</main><!--footer-->
+<dialog id="demo" aria-labelledby="demo-title"><div class="dialog-header"><h2 id="demo-title">On the turntable.</h2><button type="button" class="close" aria-label="Close video">×</button></div>
+  <video controls playsinline preload="none" muted aria-label="The Squeeze Play prototype spinning on a turntable" src="./images/prototype-spin.mp4"></video>
+  <p class="video-caption">The original prototype in motion.</p></dialog>
+</body></html>
