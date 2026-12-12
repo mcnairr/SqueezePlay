@@ -1,5 +1,5 @@
 const titles = {
-  index: 'Squeeze Play | The one-handed 45 RPM adapter',
+  index: 'Squeeze Play | Adapter for large-hole 45 RPM records',
   'how-it-works': 'How the adapter works | Squeeze Play',
   faq: 'First-run FAQ | Squeeze Play',
   waitlist: 'Join the first-run waitlist | Squeeze Play',
@@ -7,8 +7,8 @@ const titles = {
 };
 
 const descriptions = {
-  index: 'A one-handed adapter for large-hole 45s. Reserve a single or pair on the Squeeze Play first-run waitlist. Production starts at 100 pre-orders.',
-  'how-it-works': 'See how the three fingertip flats flex to release your 45 and explore the Squeeze Play design.',
+  index: 'Designed to make changing large-hole 45s easier. Reserve a single or pair on the Squeeze Play first-run waitlist. Production starts at 100 pre-orders.',
+  'how-it-works': 'See how to squeeze and lift the adapter, then remove your 45 with your other hand.',
   faq: 'Find answers about record fit, first-run pricing, reservations and production.',
   waitlist: 'Choose your Squeeze Play adapter and register your interest in the first production run.',
   privacy: 'How Squeeze Play handles waitlist details and measures interest in the first run.',
